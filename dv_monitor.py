@@ -40,6 +40,22 @@ NEWS_URL = (
     + "+when:7d&hl=en-US&gl=US&ceid=US:en"
 )
 
+BING_URL = (
+    "https://www.bing.com/news/search?q="
+    + quote(NEWS_QUERY)
+    + "&format=rss&setmkt=en-US"
+)
+GDELT_URL = (
+    "https://api.gdeltproject.org/api/v2/doc/doc?query="
+    + quote('("diversity visa" OR "DV-2028" OR "green card lottery")')
+    + "&mode=artlist&maxrecords=25&format=json&timespan=7d&sort=datedesc"
+)
+NEWS_SOURCES = [
+    ("Google News", NEWS_URL),
+    ("Bing News", BING_URL),
+    ("GDELT", GDELT_URL),
+]
+
 # Слова на странице, которые делают уведомление «срочным»
 HOT_PATTERNS = [
     r"DV-?2028",
@@ -80,17 +96,46 @@ def clean_text(html: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def fetch(url: str):
+def fetch_via_proxy(url: str):
+    """Запасной путь: читаем страницу через r.jina.ai (их сервер, а не GitHub)."""
     try:
-        r = http_get(url)
+        r = requests.get(
+            "https://r.jina.ai/" + url,
+            headers={"X-Return-Format": "text", "Accept": "text/plain"},
+            timeout=60,
+        )
         if r.status_code != 200:
-            return None, f"HTTP {r.status_code}"
-        text = clean_text(r.text)
+            return None, f"proxy HTTP {r.status_code}"
+        # убираем строки, которые меняются сами по себе
+        lines = [
+            ln for ln in r.text.splitlines()
+            if not ln.lower().startswith(("published time", "warning:"))
+        ]
+        text = re.sub(r"\s+", " ", " ".join(lines)).strip()
         if len(text) < 200:
-            return None, "пустой ответ"
+            return None, "proxy: пустой ответ"
         return text, None
     except Exception as e:  # noqa: BLE001
-        return None, str(e)[:120]
+        return None, f"proxy: {str(e)[:100]}"
+
+
+def fetch(url: str):
+    direct_err = None
+    try:
+        r = http_get(url)
+        if r.status_code == 200:
+            text = clean_text(r.text)
+            if len(text) >= 200:
+                return text, None
+            direct_err = "пустой ответ"
+        else:
+            direct_err = f"HTTP {r.status_code}"
+    except Exception as e:  # noqa: BLE001
+        direct_err = str(e)[:120]
+    text, perr = fetch_via_proxy(url)
+    if text:
+        return text, None
+    return None, f"{direct_err}; {perr}"
 
 
 def send_telegram(msg: str) -> None:
@@ -108,27 +153,43 @@ def send_telegram(msg: str) -> None:
 
 
 def fetch_news():
-    """Возвращает (список {title, link}, ошибка)."""
-    try:
-        r = requests.get(NEWS_URL, headers=HEADERS, timeout=30)
-        if r.status_code != 200:
-            return [], f"HTTP {r.status_code}"
-        root = ET.fromstring(r.content)
-        items = []
-        for it in root.iter("item"):
-            title = (it.findtext("title") or "").strip()
-            link = (it.findtext("link") or "").strip()
-            if title and link:
-                items.append({"title": title, "link": link})
-        return items, None
-    except Exception as e:  # noqa: BLE001
-        return [], str(e)[:120]
+    """Пробует источники по очереди. Возвращает (список {title, link}, ошибка)."""
+    errors = []
+    for name, url in NEWS_SOURCES:
+        try:
+            r = http_get(url)
+            if r.status_code != 200:
+                errors.append(f"{name}: HTTP {r.status_code}")
+                continue
+            items = []
+            if name == "GDELT":
+                data = json.loads(r.text)
+                for a in data.get("articles", []):
+                    title = (a.get("title") or "").strip()
+                    link = (a.get("url") or "").strip()
+                    if title and link:
+                        items.append({"title": title, "link": link})
+            else:
+                root = ET.fromstring(r.content)
+                for it in root.iter("item"):
+                    title = (it.findtext("title") or "").strip()
+                    link = (it.findtext("link") or "").strip()
+                    if title and link:
+                        items.append({"title": title, "link": link})
+            print(f"Новости: источник {name} ответил, записей: {len(items)}")
+            return items, None
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{name}: {str(e)[:60]}")
+    return [], "; ".join(errors)
 
 
 def main() -> int:
     state = json.loads(STATE_FILE.read_text("utf-8")) if STATE_FILE.exists() else {}
     first_run = not state
-    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    manual = (
+        os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+        or "test" in sys.argv[1:]
+    )
     alerts = []
 
     # ---- 1. Официальные страницы ----
