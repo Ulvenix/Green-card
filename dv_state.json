@@ -10,5 +10,6 @@
   },
   "https://travel.state.gov/content/travel/en/News/visas-news.html": {
     "error": "HTTP 403"
-  }
+  },
+  "_heartbeat": "2026-12-06"
 }
