@@ -66,11 +66,12 @@ def send_telegram(msg: str) -> None:
     if not token or not chat:
         print("[!] TG_BOT_TOKEN / TG_CHAT_ID не заданы. Сообщение:\n" + msg)
         return
-    requests.post(
+    r = requests.post(
         f"https://api.telegram.org/bot{token}/sendMessage",
         json={"chat_id": chat, "text": msg, "disable_web_page_preview": True},
         timeout=30,
     )
+    print(f"Telegram ответил: {r.status_code} {r.text[:200]}")
 
 
 def main() -> int:
@@ -104,6 +105,8 @@ def main() -> int:
 
     if first_run:
         send_telegram("✅ Мониторинг DV-лотереи запущен. Начальное состояние страниц сохранено.")
+    elif os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        send_telegram("✅ Проверка связи: мониторинг DV-лотереи работает.")
     for a in alerts:
         send_telegram(a)
     print(f"Готово. Уведомлений: {len(alerts)}")
