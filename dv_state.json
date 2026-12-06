@@ -1,0 +1,14 @@
+{
+  "https://dvprogram.state.gov/": {
+    "error": "HTTP 403"
+  },
+  "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html": {
+    "error": "HTTP 403"
+  },
+  "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/diversity-visa-instructions.html": {
+    "error": "HTTP 403"
+  },
+  "https://travel.state.gov/content/travel/en/News/visas-news.html": {
+    "error": "HTTP 403"
+  }
+}
