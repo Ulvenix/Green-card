@@ -1,23 +1,23 @@
 {
   "https://dvprogram.state.gov/": {
-    "hash": "4376251990af1003592587f10442155809f03a5fc83dee257a6ff8b7d41527bd",
+    "hash": "f049f7c19b777e6dc3b7471610dd5ea02a90bf92c0bdec7c362333f75d15154f",
     "hot": false,
-    "error": "HTTP 403; proxy HTTP 401"
+    "error": null
   },
   "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html": {
-    "hash": "c8e582094f9c2cdc0915a6cead76f8bac49deef45ee00fb17712e88abfa56d79",
+    "hash": "3b4865d5d67b8dd060d37e9376f6d26789a33aba6f8d0dd5c35c5a291bbae259",
     "hot": false,
-    "error": "HTTP 403; proxy HTTP 401"
+    "error": null
   },
   "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/diversity-visa-instructions.html": {
-    "hash": "f4ae876556547aab481d13ad3677876d14c4f23aa69ceee7702d0cd006fd1924",
+    "hash": "1fba32677722b7bddd7ffadb79d24d6cb22b2bba78cc22a2da211377b6a4ee2a",
     "hot": false,
-    "error": "HTTP 403; proxy HTTP 401"
+    "error": null
   },
   "https://travel.state.gov/content/travel/en/News/visas-news.html": {
-    "hash": "9cf6be63ccaafdda69b8beee62c232eb28b5dfb48c44ba3e9f7c00f402d3a4b8",
+    "hash": "6461229bcfbfc90ead951b895fc56b37ad3616e7956d87f848b76fe9ff7f769d",
     "hot": false,
-    "error": "HTTP 403; proxy HTTP 401"
+    "error": null
   },
   "_heartbeat": "2026-12-18",
   "_news_seen": [
@@ -124,6 +124,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbTdKd0ZIRXlZZ3ZWX29DUHp0UHo1bUk3YXFsWFRVa2VSSkpCMVBwakd3OU5OOXA1Rlo0YWdLMWEyRDZJZVdySnBKeWx2dXRzOEl4Zi0tR1VhdmFOTEdaMzB1Ry0xYmVaRE04bDNwbTB4YTdGNWxqNWN0MFJ0TWg2em1iU2NrdGZIeGc?oc=5",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRVlELTZyWWF2RDVkVFdUWmE0a0RVLXB5NEhrdmp0SDVLRURhR3poQ2pnOHFkSEstaldKOW5lM1Btdmx0ck1Md1dmMHBYd3R0dUdVcjBGWEhOdFZkTVF5VnVnbGhUR2lpcmprZ0ExMHlRSXZ6UWFsM01jRExWVFE1UnZiZ3VQZXJEOGYtVjhIdDlMVEI5c1ctY010Z3dpVkdtUGsxSUhfdXNLdWdtb2dkVHBaRVhHS3dKS3BVNmtyMG1rdVNlRGNldjljZnNWbnktbkYw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaS04ZHgxSGQ5TG1ueEF2RlRqeVZrT3MtcVRfMzFzMjVPWTg0ZE1Td0lOQjhQbTdpWS01OTVETlQxX29HZlJoUE9zanYtZWhtRy1GN2ozR3prUjd5NF90U1o5M3B2SVcybmplSndnVFlqQWUyaTBKS0M4WWw0b0xDTkhsOGtSdVU?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaS04ZHgxSGQ5TG1ueEF2RlRqeVZrT3MtcVRfMzFzMjVPWTg0ZE1Td0lOQjhQbTdpWS01OTVETlQxX29HZlJoUE9zanYtZWhtRy1GN2ozR3prUjd5NF90U1o5M3B2SVcybmplSndnVFlqQWUyaTBKS0M4WWw0b0xDTkhsOGtSdVU?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2RxQW00elk3ZG52Y2dSUy1wX2g1RGR3aF9lUDBkeGdNV25zUUhWbDBlOTV3akpINl9naG01SjFGZWdRZlMyaWx1V3ctcHVxWE1vQzF5NFZtN2N3SGd2TENab3dOTXJIYXdOb1VPZkhCdE5aQ0RGcEprRk5MSVN5THBMV2cyQzE3NUw4QXgtX0puOVRGZ09PU0Rn?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFVwMl80bmczcWxROHhBVmRxSlJ5UldVTEhnWmRvc2oxZGl6elB6a3JnRm1fbHZoR0cxcUZfVFAtTGkxdWpienp4aWM0cGp4QXNKazNoMWQwTVZLMGt2dEJNZklaQWxVNFA0RjM4Q3V4ODRoSTBiamJaekc4cEhBM3NqSUtvcFdSWGw3TFI0anJKU0JkOEJmTF9pbkZackNEYUoyUzJLUXRuSmx4dklXNy1EbVMxTDVfN3l2QXBxMEpSallQaUUzMUV3V3pic1VxT1JvYkpoWklQbktfbWfSAeMBQVVfeXFMTnBHa0xxQkllUl96a0N6SUZ3MU1Sd0pKRXQ5cjBiUzNPX1lUcmVFcHFncFdMZkJXSzhTVURfakJjcjNWdlRURU9xbkFiVjBNZU1DNzY4SHRPNnJKdjZQeFAya3o5YWpqMS1fa0hfUF9fbjlsZVQtNUJZRDdnTE9uWHRUTTBEOVNjdHo5S05lU0V4blVyOENCNFlnZjVsam9iczZjSjFiSnVSTXhVdkhPNURod0xlQ3dTTWJGU2RPaHphYlIyRGtYcnpVYmhDcDFKUHh2MkI2VmtHQ05JMGJJWmF1UGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXBFQ0JWTnJfRGtIeVFqNXcySGVDeE1Pb2o3TV9SM3VVNDQ1Qlg5MHRsSjRkWFhuWEpNM1I5c2xhY2QwVE1McDgxQWpnNU9JYVpCWnRsV2c2WXVZbnIySmdnd2RTOVJfZXlKWkpQWldhMnRlZU9KTjc2Qms0aU9WYTNRMTZnMVgzWWlVM2RLRHdkYlJock41NDZEMVQ1UmxWR0tHeFZxX09jbEE1MmEyMm1INm83dmRM?oc=5"
   ]
 }
