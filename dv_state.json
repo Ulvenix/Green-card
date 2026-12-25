@@ -2,22 +2,22 @@
   "https://dvprogram.state.gov/": {
     "hash": "a07269b3064aeeb56fe23e8ce136b922c221e821b31f2e165178a1cab58ebcf9",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html": {
     "hash": "20c809b5ad231de40c1242b04230debce28524ac28cc433d90e7a0635120fdc1",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/diversity-visa-instructions.html": {
     "hash": "7f5e12328047cd4446662d2234b1c4b48711e7921504bdcad7596b877e0816da",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "https://travel.state.gov/content/travel/en/News/visas-news.html": {
     "hash": "11203ca601cf273ab9ae83a80ab4eb13ba9dfd48ea84758bd5c59bcab64cc2b5",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "_heartbeat": "2026-12-25",
   "_news_seen": [
@@ -186,6 +186,12 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWXFjVk5xbE0tb2Y3Ums2TU1oZFd6REdYRFpVQW93QlVOQW03WE9xYWRkNU43LUNTemF5TUt2WmU3UzJocHA3UWVza25SWURFajNPdEJFSWV0VjhPVGMyZkhSRHkwMlJSdXJPMFYyNk9kc0hSQWdsX0ZzVXFLRHVIUmpKdXM0b1ZiZFV3cFJ2ZTVEc09NbVE?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hZzVidHFSUWlhalRscW55a3dkaG4yUFNVczljNEZDaFZva2ZWakFHS3lLMndNdXNuR2hpaC1zdDZvbUlBWDA3LURjS0x1eURKMFlMX1ozMzh1eUxBM2l2eFpkTmdQOEdjU2dlbFVpWTNWbzA?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1ZSaURENTFQMWFzNVdHZHByNnM3WTJtOEw2S2g4bmxnSWlhX1RmTXoydlNaN2xKSTkzWEJQSlRLU0N1X2hic1EzUDFUb2l4dTNXQk5tSkNVbTF3WnNMRVdjbDVyYmJJS21OWS0zMTZZSUFvbjlmRVpZbUhELV9fVy1LQ0prRk5sQ3Y1aUtUSU9hOVpzMmJCaUtsLWw?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0I1QVRYbTBFOUg2dE5YYlh1ZVBpRmhZNEhVUjB5aTh2cEFIZTEtTnJYOERkQ1VFd3NGeU1Ca0hPNzZQSEZuU2xtVFlsLURMaDM4Q2xlUEZvZER0WENkZHJpWkJSTHRLSXR4dnZqWFU1TGx5cG5pcm1yNEQ2YnNnbk1lS1JoeG1iUUZsNTZJTDBnOFVJcTJMUjBPNjBWeXpmVkUyTDlqWWZ1T3ZGXzBCN29wTS0?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0I1QVRYbTBFOUg2dE5YYlh1ZVBpRmhZNEhVUjB5aTh2cEFIZTEtTnJYOERkQ1VFd3NGeU1Ca0hPNzZQSEZuU2xtVFlsLURMaDM4Q2xlUEZvZER0WENkZHJpWkJSTHRLSXR4dnZqWFU1TGx5cG5pcm1yNEQ2YnNnbk1lS1JoeG1iUUZsNTZJTDBnOFVJcTJMUjBPNjBWeXpmVkUyTDlqWWZ1T3ZGXzBCN29wTS0?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUE2SVJWTkJuU0NZWjIyRVVvai1qaXZ1aXYzNnFscFJHN3RkN3d5VTByRzFub2hYTHNGS2x6ZjRRZWxpaVpra0I2VmJ6SUZOLXhNUG1uc0NkbFdLYXdiS0dVMXdMZk9EVFdHM0MtTzVWRTlfYW4tX1ZCTGdoLVdVUVAzTXpSbXJWTGFWNEdHLUFyQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWlDSVB6bGlIOWZQbmpza2pXTlBqVllzLUZGc2toWlA3YlpxTm14d2hhOURxOVJKTGw2WGRrYUlSX3hyY0ZlV2x6VE5kQk1yZTNWUklSa2MxUTRwTFVJWGl4OE9LaXpyaC04X1dTY2ViUktocnFydFhQY2ppNG1sbHliQXg5LXNJN3NHMHZBc1Yxa0Z1Nl9PbFE4VlR4Y2xwdWtxNDJoUHgwcS1qSmFIVG9CZ2dyU1JJ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdW5SdGt4Zll2dEExUEVKMW5uWWpHb1pzSTJRbE1Nd0FVQkRCQzEwMFhCanNjRFRQdmJPem5UQU9ZQ1Vzb1hPMUNoSkdReTRjOWhzbkNzWk0tcC1fRkx4d1VIYjRfS0ZsM2F2S19GWWFRRE9QaFRWUHFyQy1tZ2cxcWx2Q2NXa2ZYWnFpZTAyVlJ3ck9XOGNBTjBYbTE4TXk0?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUktiYTN2WG82ZlpJc2FMVFQxZUdJVEVDaGE3eDducFI4Zml1MmJHaVJIOFg1YzA4V1ZxcmZCb0hnQUhWc01PZW4zb3RwZ3hrY0J1UlRtNHptbTJjdXNjc2N6aTFubWlkeHZUdjFYZkxzeUlJdm9ZS0w3dm9Bb0VrZWpPYW4zTGpVd0lDSm1EYkNZb0hia2FETDJhRFNMbXlSY2tESHFKaEo?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2JVSVdGMU9aQVBhYy1paXMyLW1Tam1zOFpmaExKVEdrdk1kLUVRMHRBRm9hdVJ5WVJROU9aVlBRNjJpZmozR0JCSzlxc3hIUUM1TjEzTnhLcHFYYmQxbDFjOUR6VFUwbnQtcmpKMEoxRlJrcEFxblVtSXdXX1EtZFNuTDVfdnRicm05U2pIb21yRjE1bHhQVVdNUEtOaG9teVJ3YlBaOXBYaDA?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdV9PNmhfdjdtWlZYR2FLRk9ONTFTb2ljRkUzMG91N1N4NTY4MnBnM0dKbmlPbW1HVlNHaUMzNk9NQVQzb0ZHLUpVeTFJd2NLUHlNaXdyRllDWHRDXzRaVE9JUTIxQWF1VzVGdmx3VVUxOXE1b3J4T05IdzR6VV8zMVVHUUF3dlUwWDNpY191bU1rSW5SMnVTQVBZcFpuRnRSMlJmOVVQVWVpWENIekVoNkxyWWNkSG4zU3Y0?oc=5"
   ]
 }
