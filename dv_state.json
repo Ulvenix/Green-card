@@ -2,22 +2,22 @@
   "https://dvprogram.state.gov/": {
     "hash": "5eaaeeebebf35b3b27967e5d5c9b5a3584a9bda62c35a87a53eb3d6a75b542e5",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html": {
     "hash": "6539381504b76ea72c146bc032ddf272c8c1c15d9dfcabc57657ac73907ddc17",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/diversity-visa-instructions.html": {
     "hash": "96e4f50df16d45ccc5e3c72fedc437b64dc412cd497f976797a90d3f5e76d605",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "https://travel.state.gov/content/travel/en/News/visas-news.html": {
     "hash": "d30d7112bc6f47cf24767717bd17ebcc761adb6e6c46967b39819ac36ff9b263",
     "hot": false,
-    "error": null
+    "error": "HTTP 403; proxy HTTP 401"
   },
   "_heartbeat": "2027-01-01",
   "_news_seen": [
